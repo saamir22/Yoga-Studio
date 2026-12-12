@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- saved from url=(0055)file:///D:/My%20Rovlox%20videos3/yoga-studio/index.html -->
+<html lang="en" data-theme="light" style=""><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yoga Studio — 50 animated asanas and mudras with Sanskrit names, two coaches, local accounts and Sage, your yoga guide.">
+  <meta name="theme-color" content="#2f6f5e">
+  <title>Yoga Studio — 50 asanas &amp; mudras</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232f6f5e'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23f7f2e7' font-family='Georgia'%3E%E0%A5%90%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./index_files/styles.css">
+</head>
+<body>
+  <a class="btn ghost small" href="file:///D:/My%20Rovlox%20videos3/yoga-studio/index.html#app" style="position:absolute;left:-9999px;top:8px;z-index:200" onfocus="this.style.left='8px'" onblur="this.style.left='-9999px'">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="logo" data-act="nav" data-view="home" aria-label="Yoga Studio home">
+        <span class="om" aria-hidden="true">ॐ</span>
+        <span>Yoga Studio<small>50 asanas &amp; mudras</small></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Main">
+        <button data-act="nav" data-view="home" class="">Home</button>
+        <button data-act="nav" data-view="poses">Poses</button>
+        <button data-act="nav" data-view="coaches">Coaches</button>
+        <button data-act="nav" data-view="progress">Progress</button>
+        <button data-act="nav" data-view="profile" class="active">Profile</button>
+      </nav>
+
+      <div class="top-actions">
+        <button class="sage-btn" id="sage-open-btn" data-act="sage-open" aria-label="Open Sage, your yoga guide">
+          <span class="spark" aria-hidden="true">✦</span><span class="label">Ask Sage</span>
+        </button>
+        <button class="icon-btn" data-act="theme" id="theme-btn" aria-label="Switch to dark theme" title="Switch colour theme">☾</button>
+        <span class="top-name" id="top-name">Hi, Guest</span>
+        <button class="avatar" id="top-avatar" data-act="nav" data-view="profile" aria-label="Open Guest's profile" style="--h: 264;">G</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1"><div class="view"><div class="page-head"><div class="profile-card"><span class="avatar" style="--h:264">G</span><div><h1>Guest <span class="badge">Guest</span></h1><p>Local guest profile · level 1 · joined Dec 2026</p></div></div><span class="badge">Local profile</span></div><div class="two-col"><div class="panel"><h3><span class="dot"></span>Account &amp; practice</h3><div class="setting-list"><div class="setting-row"><span>Your coach<span class="sub">Changes home picks and Sage’s voice.</span></span><span class="chips"><button class="chip " data-act="set-coach" data-coach="abhay">Abhay</button><button class="chip active" data-act="set-coach" data-coach="anaya">Anaya</button></span></div><div class="setting-row"><span>Appearance<span class="sub">Light for daylight, dark for evening.</span></span><button class="btn ghost small" data-act="theme">Use dark theme</button></div><div class="setting-row"><span>Export progress<span class="sub">A JSON backup of this profile.</span></span><button class="btn ghost small" data-act="export">Export</button></div><div class="setting-row"><span>Import progress<span class="sub">Restore a Yoga Studio backup file.</span></span><button class="btn ghost small" data-act="import">Import</button></div><div class="setting-row"><span>Reset progress<span class="sub">Clear XP, streaks and practice history.</span></span><button class="btn ghost small" data-act="reset">Reset</button></div><div class="setting-row"><span>Sign out<span class="sub">Your profile stays on this device.</span></span><button class="btn ghost small" data-act="signout">Sign out</button></div><div class="setting-row"><span>Delete account<span class="sub">Removes this profile and its progress.</span></span><button class="btn danger small" data-act="delete">Delete</button></div></div><input type="file" id="import-file" accept="application/json,.json" data-change="import" hidden=""></div><div class="panel"><h3><span class="dot"></span>Sage AI</h3><form class="ai-panel" id="ai-form" autocomplete="off"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap"><span class="ai-status on">Online · OpenRouter</span><span class="hint">Saved. Try “Test connection”.</span></div><div class="field"><label for="ai-provider">Provider</label><select id="ai-provider" name="provider" data-change="ai-provider"><option value="openai">OpenAI</option><option value="gemini">Google Gemini</option><option value="openrouter" selected="">OpenRouter</option><option value="custom">Custom endpoint</option></select><span class="hint">Free models end in :free and cost nothing. Paid models need credits.</span></div><div class="field"><label for="ai-key">API key</label><input id="ai-key" name="key" type="password" value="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" placeholder="Paste your key" spellcheck="false"></div><div class="field-row"><div class="field"><label for="ai-model">Model</label><input id="ai-model" name="model" value="openrouter/free" placeholder="openrouter/free" spellcheck="false"></div><div class="field"><label for="ai-enabled">Online status</label><label class="switch-row" style="border:1px solid var(--line-strong);border-radius:12px;padding:11px 13px;background:var(--surface);text-transform:none;letter-spacing:0;font-size:.88rem;color:var(--ink)"><input type="checkbox" id="ai-enabled" name="enabled" checked=""> Use online AI</label></div></div><div class="import-row"><button class="btn primary small" type="submit">Save settings</button><button class="btn ghost small" type="button" data-act="ai-test">Test connection</button><button class="btn ghost small" type="button" data-act="ai-remove">Remove key</button></div><p class="hint">Free OpenRouter models end in <b>:free</b> — the demo uses <b>openrouter/free</b>. If the AI fails, Sage answers offline automatically. Avoid typing private health details into any online AI.</p></form></div></div><div class="panel" style="margin-top:18px"><h3><span class="dot"></span>About Yoga Studio</h3><p class="hint" style="font-size:.85rem">A static app with 50 animated practices. Sanskrit (Devanagari) sits above the English name everywhere. Accounts, XP, streaks and history live in this browser’s localStorage — clearing site data removes them. Sage works fully offline; online AI is optional and uses your own key. Yoga guidance here is educational, not medical advice.</p></div></div></main>
+
+  <footer>
+    <div class="container">
+      <span>Yoga Studio · all data stays on this device · <span id="foot-count">36 asanas · 14 mudras</span></span>
+      <span>Sanskrit first, English below · move gently, breathe slowly</span>
+    </div>
+  </footer>
+
+  <div class="drawer-scrim" id="drawer-scrim" data-act="sage-close"></div>
+  <aside class="drawer" id="sage-drawer" aria-label="Sage, your yoga guide" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="sage-orb" aria-hidden="true">✦</span>
+      <div>
+        <h3>Sage</h3>
+        <div class="sub" id="sage-status">Sage · Online · OpenRouter</div>
+      </div>
+      <button class="icon-btn" data-act="sage-close" style="margin-left:auto" aria-label="Close Sage">✕</button>
+    </div>
+    <div class="drawer-body" id="sage-body" aria-live="polite"><div class="msg user"><span class="who">You</span><div class="bubble">HI</div></div><div class="msg bot"><span class="who">Sage · Anaya</span><div class="bubble">Namaste, Guest. I'm <strong>Sage</strong>, here with <strong>Anaya</strong>'s voice today. Ask me about any of the 50 poses, a short sequence, your breath, or a mudra — or tap a prompt below.</div></div><div class="msg user"><span class="who">You</span><div class="bubble">How are you?</div></div><div class="msg bot"><span class="who">Sage · Anaya</span><div class="bubble">I'm not sure I caught that, Guest. I'm best with the studio itself: a pose, a mudra, a breath, or a short sequence.
+
+Try asking:
+• “Tell me about Trikonasana”
+• “Suggest a short morning flow”
+• “How do I do Chin Mudra?”
+• “Which poses are gentle for my lower back?”
+
+Or begin with <strong>Pārśvottānāsana</strong> (Pyramid Pose) in the Poses tab.</div></div><div class="msg user"><span class="who">You</span><div class="bubble">What is minecraft</div></div><div class="msg bot"><span class="who">Sage · Anaya</span><div class="bubble">I’m here to guide you through yoga poses, breath, or sequences. Choose one:
+
+• “Tell me about Trikonasana (Triangle Pose)”
+• “Suggest a short morning flow”
+• “How do I do Chin Mudra?”
+• “Which poses are gentle for my lower back?”
+
+Next step: select a bullet that interests you.</div></div></div>
+    <div class="quick-prompts" id="sage-quick" hidden="">
+      <button data-act="quick-ask" data-q="I'm a beginner — where do I start?">Where do I start?</button>
+      <button data-act="quick-ask" data-q="Suggest a short morning flow">Morning flow</button>
+      <button data-act="quick-ask" data-q="What is the difference between an asana and a mudra?">Asana vs mudra</button>
+      <button data-act="quick-ask" data-q="Which poses are gentle for my lower back?">Lower back</button>
+    </div>
+    <form class="chat-form" id="sage-form" autocomplete="off">
+      <input id="sage-input" name="message" placeholder="Ask about a pose, breath or sequence…" maxlength="600" aria-label="Ask Sage a question">
+      <button type="submit" aria-label="Send">↑</button>
+    </form>
+    <div class="ai-note" id="sage-note">Online AI uses your saved key. Avoid sharing private details.</div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Sage AI settings saved</div>
+
+  <script src="./index_files/config.js"></script>
+  <script src="./index_files/data.js"></script>
+  <script src="./index_files/pose.js"></script>
+  <script src="./index_files/core.js"></script>
+  <script src="./index_files/ai.js"></script>
+  <script src="./index_files/learn.js"></script>
+  <script src="./index_files/app.js"></script>
+
+
+</body></html>
